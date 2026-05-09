@@ -1,0 +1,133 @@
+.card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  transition: box-shadow 0.15s;
+}
+
+.card:hover {
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.75rem;
+}
+
+.author {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: #1a1a1a;
+  font-family: 'Georgia', serif;
+}
+
+.date {
+  font-size: 0.78rem;
+  color: #999;
+  font-family: 'Courier New', monospace;
+}
+
+.edited {
+  font-size: 0.75rem;
+  color: #bbb;
+  font-style: italic;
+}
+
+.content {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: #2d2d2d;
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.ownerActions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #f0f0f0;
+}
+
+.editBtn {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  cursor: pointer;
+  color: #555;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.editBtn:hover { border-color: #1a1a1a; color: #1a1a1a; }
+
+.deleteBtn {
+  padding: 0.3rem 0.75rem;
+  font-size: 0.8rem;
+  background: transparent;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  cursor: pointer;
+  color: #c0392b;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.deleteBtn:hover { border-color: #c0392b; background: #fff5f5; }
+.deleteBtn:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.editArea { display: flex; flex-direction: column; gap: 0.4rem; }
+
+.textarea {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  box-sizing: border-box;
+  transition: border-color 0.15s;
+}
+
+.textarea:focus { border-color: #1a1a1a; }
+
+.charCount { font-size: 0.75rem; color: #bbb; text-align: right; }
+
+.error { color: #c0392b; font-size: 0.82rem; margin: 0; }
+
+.editActions { display: flex; gap: 0.5rem; margin-top: 0.25rem; }
+
+.saveBtn {
+  padding: 0.35rem 0.9rem;
+  background: #1a1a1a;
+  color: #fff;
+  border: none;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.15s;
+}
+.saveBtn:hover { background: #333; }
+.saveBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.cancelBtn {
+  padding: 0.35rem 0.9rem;
+  background: transparent;
+  color: #666;
+  border: 1px solid #d0d0d0;
+  border-radius: 3px;
+  font-size: 0.82rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+.cancelBtn:hover { border-color: #999; }
